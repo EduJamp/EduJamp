@@ -119,11 +119,11 @@
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
 
 <!--START_SECTION:quote-->
-🚀 **Frase motivadora:** *Escribe código como si el tipo que va a mantenerlo fuera un psicópata violento que sabe dónde vives. — John F. Woods*
+🚀 **Frase motivadora:** *El código es como el humor. Cuando tienes que explicarlo, es malo. — Cory House*
 <!--END_SECTION:quote-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
 
 <!--START_SECTION:joke-->
-💡 **Chiste del día:** *- ¡Mamá, mamá! En el colegio me dicen que soy un procesador multicore. - ¡Hijo, no hables en paralelo!*
+💡 **Chiste del día:** *Hay 10 tipos de personas en el mundo: los que entienden binario y los que no.*
 <!--END_SECTION:joke-->
